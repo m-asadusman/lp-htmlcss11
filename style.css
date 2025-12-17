@@ -1,0 +1,255 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f6f6f6;
+    color:#111;
+}
+
+header{
+    background:#fff;
+    border-bottom:1px solid #ddd;
+}
+
+.topBar{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 40px;
+    font-size:14px;
+    background:#111;
+    color:#fff;
+}
+
+.topBar .icons{
+    display:flex;
+    gap:15px;
+    cursor:pointer;
+}
+
+.mainHeader{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 40px;
+}
+
+.logo{
+    font-size:28px;
+    letter-spacing:4px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav li{
+    cursor:pointer;
+}
+
+.search{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:1px solid #ccc;
+    padding:6px 10px;
+}
+
+.search input{
+    border:none;
+    outline:none;
+}
+
+.main{
+    height:80vh;
+    background:url(./assets/hero.jpg);
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:80px;
+}
+
+.mainText{
+    background:rgba(255,255,255,.9);
+    padding:50px;
+    max-width:400px;
+}
+
+.mainText h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.mainText p{
+    margin-bottom:25px;
+}
+
+.mainText button{
+    padding:12px 26px;
+    background:#111;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    width:85%;
+    margin:100px auto;
+}
+
+.category{
+    background:#fff;
+    padding:40px;
+    text-align:center;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.products{
+    width:85%;
+    margin:0 auto 140px;
+}
+
+.products h2{
+    font-size:36px;
+    margin-bottom:60px;
+    text-align:center;
+}
+
+.productGrid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.product{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+.product .img{
+    height:220px;
+    background-size:cover;
+    background-position:center;
+    margin-bottom:15px;
+}
+
+.img1{
+    background:url(https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.img2{
+    background:url(https://images.unsplash.com/photo-1758702701300-372126112cb4?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.img3{
+    background:url(https://images.unsplash.com/photo-1612817159623-0399784fd0ce?q=80&w=1450&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.img4{
+    background:url(https://images.unsplash.com/photo-1602082430164-0c1927ddecb2?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+
+.product span{
+    font-weight:bold;
+}
+
+.promo{
+    background:#111;
+    color:#fff;
+    padding:120px 40px;
+    text-align:center;
+}
+
+.promo h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.promo button{
+    margin-top:25px;
+    padding:12px 28px;
+    background:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    margin:120px 0;
+}
+
+.feature{
+    text-align:center;
+}
+
+.feature i{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#fff;
+    padding:40px;
+    text-align:center;
+}
+
+.footerLinks{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:15px;
+}
+
+@media (max-width:1024px){
+    .categories{
+        grid-template-columns:1fr 1fr;
+    }
+    .productGrid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media (max-width:768px){
+    nav{
+        display:none;
+    }
+    .main{
+        padding:40px;
+        height:60vh;
+    }
+    .features{
+        flex-direction:column;
+        gap:40px;
+    }
+}
+
+@media (max-width:480px){
+
+    .main{
+        height:45vh;
+    }
+
+    .mainText h2{
+        font-size:32px;
+    }
+    .categories{
+        grid-template-columns:1fr;
+    }
+    .productGrid{
+        grid-template-columns:1fr;
+    }
+}
